@@ -4,5 +4,5 @@ EnvelopLive is the Ableton Live software used to control the ENVELOP system.  It
 
 Useful links:
 
-[ENVELOP Website](http://envelop.us)
-[ENVELOP Audio Interface I/O Spec](ENVELOP-RME-Fireface-UFX-Channel-Mapping)
+* [ENVELOP Website](http://envelop.us)
+* [ENVELOP Audio Interface I/O Spec](ENVELOP-RME-Fireface-UFX-Channel-Mapping)
