@@ -12,7 +12,7 @@ Let's start by looking at the most important routing element, the [[E4L Master B
 
 [[/media/E4L-Master-Bus-Input.png|E4L Master Bus]]
 
-Note the left-section of the E4L Master Bus. The blue text in this device shows us that the E4L Master bus is receiving 16 channels of ambisonics audio from a special internal bus. The key thing to understand is that this device is not just listening to the stereo input of the Ableton track. Rather, it is receiving 16-channels of encoded audio on a special internal bus, which may be monitored and decoded. We'll come back to this device later.
+Note the left-section of the E4L Master Bus. The blue text in this device shows us that the E4L Master bus is receiving 16 channels of ambisonics audio from a special internal bus. The key thing to understand is that this device is not just listening to the stereo input of the Ableton track. Instead, it directly monitors and decodes the E4L bus. We'll come back to this device later.
 
 ### Encoding Stereo to Ambisonics
 
@@ -34,8 +34,16 @@ A third routing option is available for E4L effects that do their processing in 
 
 In this example, we have an [[E4L Source Panner]] followed by an [[E4L Meter]]. Instead of sending its output to the [[E4L Master Bus]], the [[E4L Source Panner]] is set to chain mode. The yellow text that the 16 channels of ambisonics audio from this device are being sent down the device chain, and received by the next E4L device on the track. Note that this is done **independently** of the stereo audio, which is also passed in parallel.
 
-### Changing the routing mode
+### Changing Routing Modes
 
 For any E4L devices with ambisonic output, the routing mode may be toggled by clicking on the vertical routing strip on the right-hand side of the device. The output routing text will toggle and change color to indicate whether ambisonics output is sent to the master bus or the chain.
 
 _Note that the final E4L device in an effects chain **must** route its audio to the [[E4L Master Bus]]. The chain option may not be enabled when there are no further E4L devices._
+
+### Decoder Outputs
+
+[[/media/E4L-Master-Bus-Output.png|E4L Master Bus Output]]
+
+The [[E4L Master Bus]] has a special output section that routes the outputs of an ambisonics decoder. The channels in these dropdown menus correspond to the sound card outputs enabled by Ableton's _Audio Output Devices_ preference.
+
+Note the special _Monitor 1+2_ toggle. If this toggle is engaged, then the first and second outputs from the decoder will be forwarded to Ableton's main stereo bus. This is useful when using the Binaural decoder with no special output routings activated. If you have enabled Output Routings in the master bus, it is best to disable the monitor switch.
