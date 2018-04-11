@@ -11,7 +11,7 @@ E4L makes use of the advanced routing capabilities in [Live 10](https://www.able
 
 * [[Getting Started]] - quick guide to basic installation and usage
 * [[System Overview]] - a high-level view of the tools and technology
-* [[Envelop for Live Routing]] - understand the E4L routing architecture
+* [[E4L Routing Architecture]] - understand the E4L routing architecture
 
 ## E4L Devices ##
 
