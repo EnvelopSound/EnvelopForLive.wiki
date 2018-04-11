@@ -10,8 +10,8 @@ Envelop for Live (E4L) is an open source audio production framework for spatial 
 E4L makes use of the advanced routing capabilities in [Live 10](https://www.ableton.com/en/live/) and [Max for Live](https://www.ableton.com/en/live/max-for-live/). Before continuing, make sure that you have installed both of these packages.
 
 * [[Getting Started]] - quick guide to basic installation and usage
-* [[System Overview]] - a high-level view of the tools and technology
 * [[E4L Routing Architecture]] - understand the E4L routing architecture
+* [[System Overview]] - a high-level view of the tools and technology
 
 ## E4L Devices ##
 
