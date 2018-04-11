@@ -18,5 +18,4 @@ Ableton Live is a digital audio workstation (DAW) created by in 1999 by Robert H
 
 ## System Architecture
 
-The Envelop for Live system consists of a set of Max For Live devices that communicate via OSC and standard audio channels to a spatial processing server. The Envelop for Live server can run either on the same computer and connect its audio channels internally via the Jack program, or on a completely separate computer and connect using hardware audio interfaces. OSC messages are dispatched to the server via a "client" standalone Max patch, which allows a global view of the spatial audio “scene” as well as network control of the processing server.
-
+The Envelop For Live system consists of a set of Max For Live devices that encode audio into the 3rd order ambisonics domain and route this audio using Max For Live's internal routing capabilities. The ambisonics-domain audio may be decoded directly within Live to a binaural output for headphone monitoring, or to an arbitrary number of speakers. For installations with a large number of speakers, it is also possible to route the 16 channels of 3rd-order Ambisonics audio to a second machine for remote decoding.
