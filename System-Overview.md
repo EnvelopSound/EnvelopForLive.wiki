@@ -21,3 +21,15 @@ Ableton Live is a digital audio workstation (DAW) created by in 1999 by Robert H
 ## System Architecture
 
 The Envelop For Live system consists of a set of Max For Live devices that encode audio into the 3rd order ambisonics domain and route this audio using Max For Live's internal routing capabilities. The ambisonics-domain audio may be decoded directly within Live to a binaural output for headphone monitoring, or to an arbitrary number of speakers. For installations with a large number of speakers, it is also possible to route the 16 channels of 3rd-order Ambisonics audio to a second machine for remote decoding.
+
+## History
+
+Version 1 of the Envelop for Live system was developed by Rama Gottfried, and was modeled on the architecture of Ircam-Spat combined with an odot port of Alex Harker's "Convolution Reverb Pro" Max For Live device adapted for use with B-Format impulse responses.
+
+For more information on the signal processing architecture please see:
+* Jean-Marc Jot, *"Efficient models for reverberation and distance rendering in computer music and virtual audio reality"*, IRCAM, 1997.
+* Markus Noisternig, Thomas Musil, et. al., *"A 3D Real Time Rendering Engine for Binaural Sound Reproduction"*, ICAD, 2003.
+* Harker, Alexander and Tremblay, Pierre Alexandre, *"The HISSTools Impulse Response Toolbox: Convolution for the Masses"*, ICMC, 2012.
+
+For information on the CNMAT-odot system please see:
+* John MacCallum, Rama Gottfried, Ilya Rostovtsev, Jean Bresson, and Adrian Freed, *"Dynamic Message-Oriented Middleware with Open Sound Control and Odot"*, ICMC, 2015.
