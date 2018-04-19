@@ -15,13 +15,14 @@ E4L makes use of the advanced routing capabilities in [Live 10](https://www.able
 
 ## E4L Devices ##
 
-In-depth tutorials are available for each of the core devices:
+More detailed manuals are available for each of the core devices:
 
 * [[E4L Master Bus]]
 * [[E4L Source Panner]]
 * [[E4L Multi-Delay]]
-* [[E4L B-Format Sampler]]
 * [[E4L B-Format Convolution Reverb]]
+* [[E4L B-Format Sampler]]
+* [[E4L Spinner]]
 
 ## Advanced Usage ##
 
