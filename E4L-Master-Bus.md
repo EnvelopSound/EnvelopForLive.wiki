@@ -4,7 +4,7 @@ The **E4L Master Bus** is the central pillar of the Envelop for Live platform. B
 
 The **E4L Master Bus** is also responsible for decoding these 16-channels of Ambisonics audio into a selected output format. These outputs may be routed to dedicated soundcard outputs, or monitored via Ableton's main stereo bus. Additionally, the device may be configured to route metadata to the [EnvelopLX](https://github.com/envelopSound/EnvelopLX) LED application.
 
-For more detail about the routing implementation see [[E4L Routing Architecture]].
+For more detail about the routing implementation see [[Routing Architecture]].
 
 ## Metering
 
