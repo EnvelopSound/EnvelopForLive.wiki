@@ -1,1 +1,1 @@
-<span style="color:#666;font-size:10px;">&copy; 2018- [Envelop](http://www.envelop.us/)</span>
+&copy; 2018 [Envelop](http://www.envelop.us/). Envelop is a 501c(3) non-profit organization.
