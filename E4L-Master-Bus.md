@@ -1,6 +1,6 @@
 [[/media/E4L-Master-Bus.png|E4L Master Bus]]
 
-The **E4L Master Bus** is the central pillar of the Envelop for Live platform. Before using any other Envelop for Live devices, create a dedicated audio track and place an instance of the **E4L Master Bus** on it. The **E4L Master Bus** receives 16 channels of 3-D encoded Ambisonics audio, which is sent from all other E4L devices. (For more detail see: [[E4L-Routing-Architecture]]).
+The **E4L Master Bus** is the central pillar of the Envelop for Live platform. Before using any other Envelop for Live devices, create a dedicated audio track and place an instance of the **E4L Master Bus** on it. The **E4L Master Bus** receives 16 channels of 3-D encoded Ambisonics audio, which is sent from all other E4L devices. (For more detail see: [[E4L Routing Architecture]]).
 
 The **E4L Master Bus** is also responsible for decoding these 16-channels of Ambisonics audio into a selected output format. These outputs may be routed to dedicated soundcard outputs, or monitored via Ableton's main stereo bus. Additionally, the device may be configured to route metadata to the [EnvelopLX](https://github.com/envelopSound/EnvelopLX) LED application.
 
@@ -10,7 +10,7 @@ The left-most metering section displays the levels of the higher-order ambisonic
 
 ### Decoding
 
-The **Decoder** drop down menu allows for selection of the decoder type. Default options are available for binaural headphone monitoring, Stereo speakers, Quad speakers, and 8-channel systems. A custom decoder may be loaded for your own particular speaker setup (for custom decoders see [[Implementing-a-custom-decoder]]).
+The **Decoder** drop down menu allows for selection of the decoder type. Default options are available for binaural headphone monitoring, Stereo speakers, Quad speakers, and 8-channel systems. A custom decoder may be loaded for your own particular speaker setup (for custom decoders see [[Implementing a Custom Decoder]]).
 
 When the **Monitor 1+2** switch is engaged, outputs 1+2 of the selected decoder will be monitored on the stereo outputs of the **E4L Master Bus** device, which are typically routed to the Ableton Master bus. This is a useful setting that is typically desired when monitoring a surround mix on a pair of stereo headphones with a Binaural decoder. 
 
