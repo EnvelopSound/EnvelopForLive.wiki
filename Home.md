@@ -30,5 +30,5 @@ More detailed manuals are available for each of the devices:
 
 Are you an audio developer, or interested in configuring a custom Envelop system?
 
-* [[Implementing a custom decoder]]
+* [[Implementing a Custom Decoder]]
 * [[Building your own E4L device]]
