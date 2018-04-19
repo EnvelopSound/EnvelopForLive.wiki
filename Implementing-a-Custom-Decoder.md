@@ -19,4 +19,6 @@ Note that decoder patches should _not_ use the **adc~** or **dac~** objects. The
 
 If you are using a system with a high number of output channels, it may be preferable to decode the Ambisonics signal on a separate process or machine. For this situation, use the **AmbiX** decoder (**e4l.decoder.ambisonics**) to route the AmbiX-format Ambisonics audio out of Ableton Live 10 to a separate machine (or another local process, using a utility like [JACK](http://jackaudio.org/) or [Loopback](https://rogueamoeba.com/loopback/)).
 
-The separate process may be written in Max, or any other programming language capable of operating on audio streams with low latency. For a reference, consult the remote decoding Max patch used by the [Envelop at the Midway](http://www.envelop.us/envelop-sf) system here: https://github.com/EnvelopSound/EnvelopForLive/tree/master/patchers/remote
+The separate process may be written in Max, or any other programming language capable of operating on audio streams with low latency.
+
+For a reference, consult the remote decoding Max patch used by the [Envelop at the Midway](http://www.envelop.us/envelop-sf) system here: https://github.com/EnvelopSound/EnvelopForLive/tree/master/patchers/remote
