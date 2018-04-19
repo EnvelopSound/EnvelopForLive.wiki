@@ -24,6 +24,8 @@ The Envelop For Live system consists of a set of Max For Live devices that encod
 
 ## History
 
+The Envelop for Live 10 architecture was developed by [Mark Slee](http://mcslee.com/) and [Rama Gottfried](http://www.ramagottfried.com/), making use of the open-source [ICST Ambisonics Tools](https://cycling74.com/tools/icst-ambisonics-tools).
+
 Version 1 of the Envelop for Live system was developed by Rama Gottfried, and was modeled on the architecture of Ircam-Spat combined with an odot port of Alex Harker's "Convolution Reverb Pro" Max For Live device adapted for use with B-Format impulse responses.
 
 For more information on the signal processing architecture please see:
