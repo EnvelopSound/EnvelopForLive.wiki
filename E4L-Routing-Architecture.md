@@ -3,7 +3,7 @@ Envelop For Live utilizes advanced routing features of Max For Live to work with
 To make clear how audio is being routed, every E4L device includes a vertical strip on the left and right sides of the device that show which audio signals the device receives, and where audio output is being routed. There are three main types of operations that E4L devices support:
 
 * Receiving and passing-thru stereo audio
-* Sending 16-channel, Ambisonics-domain audio to the E4L Master Bus
+* Sending 16-channel, Ambisonics-domain audio to the [[E4L Master Bus]]
 * Forwarding 16-channel, Ambisonics-domain audio down an E4L processing chain
 
 ### E4L Master Bus
@@ -12,7 +12,7 @@ Let's start by looking at the most important routing element, the [[E4L Master B
 
 [[/media/E4L-Master-Bus-Input.png|E4L Master Bus]]
 
-Note the left-section of the E4L Master Bus. The blue text in this device shows us that the E4L Master bus is receiving 16 channels of ambisonics audio from a special internal bus. The key thing to understand is that this device is not just listening to the stereo input of the Ableton track. Instead, it directly monitors and decodes the E4L bus. We'll come back to this device later.
+Note the left-section of the [[E4L Master Bus]]. The blue text in this device shows us that the [[E4L Master Bus]] is receiving 16 channels of ambisonics audio from a special internal bus. The key thing to understand is that this device is not just listening to the stereo input of the Ableton track. Instead, it directly monitors and decodes the E4L bus. We'll come back to this device later.
 
 ### Encoding Stereo to Ambisonics
 
@@ -24,7 +24,7 @@ The second most important operation is the conversion of stereo input audio into
 
 **Ambisonics Output.** Now, looking at the right side of this device, we see that two different types of audio are being output. In the blue text up top, we see that 16-channels of Ambisonics audio are being sent to the [[E4L Master Bus]]. These 16 channels of encoded audio are output from this device directly to the master bus. Note that any additional effects or processing added _after_ this device in the chain will not affect the surround-encoded audio. You can think of this routing like an auxiliary send - at this point in the signal chain, the audio leaves this channel strip and is sent to another now.
 
-**Ambisonics Output.** On the bottom, we see that the stereo audio that was input to this track is also being simultaneously output. The stereo audio is passed through unaffected by the surround encoding. This is useful for situations where we may want to apply a second Source Panner to render the audio in multiple positions simultaneously, or if we may wish to add other stereo effects after the first Source Panner and position those distinctly.
+**Ambisonics Output.** On the bottom, we see that the stereo audio that was input to this track is also being simultaneously output. The stereo audio is passed through unaffected by the surround encoding. This is useful for situations where we may want to apply a second [[E4L Source Panner]] to render the audio in multiple positions simultaneously, or if we may wish to add other stereo effects after the first Source Panner and position those distinctly.
 
 ### Chaining Ambisonics Effects
 
