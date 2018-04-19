@@ -2,9 +2,9 @@
 
 Download the latest release: [https://github.com/EnvelopSound/EnvelopForLive/releases](https://github.com/EnvelopSound/EnvelopForLive/releases)
 
-The release contains a folder with all the Envelop For Live devices. For easy access, you may wish to bookmark this folder in the **Places** section of Ableton Live, either by dragging and dropping or using the **Add folder...** option.
+The release contains a folder with all the Envelop for Live devices. For easy access, you may wish to bookmark this folder in the **Places** section of Ableton Live, either by dragging and dropping or using the **Add folder...** option.
 
-[[/media/E4L-Places.png|Places]]
+[[/media/E4L-Places-Add.png|Places]]
 
 ## Basic Operation
 
