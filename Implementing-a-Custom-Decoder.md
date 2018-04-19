@@ -1,6 +1,6 @@
 The [[E4L Master Bus]] supports loading any max patcher with 16 inputs and 16 outputs as a custom decoder. If you have a unique multi-channel speaker setup, you can write your own Max patch and load it as a decoder.
 
-Reference decoders are located at:
+Reference decoders are located at:  
 https://github.com/EnvelopSound/EnvelopForLive/tree/master/patchers/decoder
 
 For an extremely basic reference on the structure of a decoder patch, consult the **e4l.decoder.example** patch file.
@@ -21,4 +21,5 @@ If you are using a system with a high number of output channels, it may be prefe
 
 The separate process may be written in Max, or any other programming language capable of operating on audio streams with low latency.
 
-For a reference, consult the remote decoding Max patch used by the [Envelop at the Midway](http://www.envelop.us/envelop-sf) system here: https://github.com/EnvelopSound/EnvelopForLive/tree/master/patchers/remote
+For a reference, consult the remote decoding Max patch used by the [Envelop at the Midway](http://www.envelop.us/envelop-sf) system here:  
+https://github.com/EnvelopSound/EnvelopForLive/tree/master/patchers/remote
