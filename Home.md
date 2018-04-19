@@ -13,16 +13,18 @@ E4L makes use of the advanced routing capabilities in [Live 10](https://www.able
 * [[E4L Routing Architecture]] - understand the E4L routing architecture
 * [[System Overview]] - a high-level view of the tools and technology
 
-## E4L Devices ##
+## Envelop for Live Devices ##
 
-More detailed manuals are available for each of the core devices:
+More detailed manuals are available for each of the devices:
 
 * [[E4L Master Bus]]
 * [[E4L Source Panner]]
-* [[E4L Multi-Delay]]
-* [[E4L B-Format Convolution Reverb]]
-* [[E4L B-Format Sampler]]
 * [[E4L Spinner]]
+* [[E4L B-Format Sampler]]
+* [[E4L B-Format Convolution Reverb]]
+* [[E4L Multi-Delay]]
+* [[E4L HOA Transform]]
+* [[E4L Meter]]
 
 ## Advanced Usage ##
 
