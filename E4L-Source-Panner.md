@@ -20,7 +20,7 @@ When operating in **Stereo** mode, **Spread** controls are enabled which indicat
 
 The **E4L Source Panner** uses the multi-channel routing capabilities of Max for Live to send 16-channels of Ambisonics output directly to the [[E4L Master Bus]]. The stereo input to the **E4L Source Panner** is passed through unaffected, allowing for chaining of multiple panning devices or other processing effects. By default, when an **E4L Source Panner** device is placed on a track, the track's outputs are set to *Sends Only*, so as to avoid the stereo output being passed to the main Ableton bus and resulting in duplicated audio output alongside the Ambisonics rendering. If you wish, you may manually override this setting to route the track's stereo output wherever you wish.
 
-For greater detail see [[E4L Routing Architecture]].
+For greater detail see [[Routing Architecture]].
 
 ### LED Control
 
