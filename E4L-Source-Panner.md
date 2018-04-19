@@ -8,7 +8,7 @@ The **Mono/Stereo** control toggles the treatment of the input signal. When set 
 
 The **Polar/XYZ** control toggles whether sounds are spatialized using a polar coordinate system of azimuth, elevation, and radius or using a cartesian coordinate system of x, y, and z values.
 
-When in **Polar** mode, **Azim** moves about the horizontal plane, with 0 corresponding to the listener facing directly ahead, positive values indicating clockwise rotation and negative values indicating anti-clockwise rotation, using degrees from -180 to +180. The **Elev*** control indicates the angle of elevation from the horizontal plane, in a range from -90 to +90 degrees. Negative values place the sound beneath the listener, positive values overhead. The **Radius** control indicates the distance of the sound source from the central listening position.
+When in **Polar** mode, **Azim** moves about the horizontal plane, with 0 corresponding to the listener facing directly ahead, positive values indicating clockwise rotation and negative values indicating anti-clockwise rotation, using degrees from -180 to +180. The **Elev** control indicates the angle of elevation from the horizontal plane, in a range from -90 to +90 degrees. Negative values place the sound beneath the listener, positive values overhead. The **Radius** control indicates the distance of the sound source from the central listening position.
 
 When in **XYZ** mode, the **X**, **Y**, and **Z** controls indicate the position of the sound source relative to the central listening position in a normalized range of -1 to +1. The **X** axis moves from left to right, **Y** axis moves from behind the listener to the front of the listener, and the **Z** axis moves from beneath the listener to overhead.
 
