@@ -38,7 +38,7 @@ In this example, we have an [[E4L Source Panner]] followed by an [[E4L Meter]]. 
 
 For any E4L devices with ambisonic output, the routing mode may be toggled by clicking on the vertical routing strip on the right-hand side of the device. The output routing text will toggle and change color to indicate whether ambisonics output is sent to the master bus or the chain.
 
-_Note that the final E4L device in an effects chain **must** route its audio to the [[E4L Master Bus]]. The chain option may not be enabled when there are no further E4L devices._
+_Note that the final E4L device in an effects chain **must** route its audio to the [[E4L Master Bus]]. Results will be unpredictable if the chain option is enabled when there are no further E4L devices._
 
 ### Decoder Outputs
 
