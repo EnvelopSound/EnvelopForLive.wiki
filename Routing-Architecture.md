@@ -24,7 +24,7 @@ The second most important operation is the conversion of stereo input audio into
 
 **Ambisonics Output.** Now, looking at the right side of this device, we see that two different types of audio are being output. In the blue text up top, we see that 16-channels of Ambisonics audio are being sent to the [[E4L Master Bus]]. These 16 channels of encoded audio are output from this device directly to the master bus. Note that any additional effects or processing added _after_ this device in the chain will not affect the surround-encoded audio. You can think of this routing like an auxiliary send - at this point in the signal chain, the audio leaves this channel strip and is sent to another now.
 
-**Ambisonics Output.** On the bottom, we see that the stereo audio that was input to this track is also being simultaneously output. The stereo audio is passed through unaffected by the surround encoding. This is useful for situations where we may want to apply a second [[E4L Source Panner]] to render the audio in multiple positions simultaneously, or if we may wish to add other stereo effects after the first Source Panner and position those distinctly.
+**Stereo Output.** On the bottom, we see that the stereo audio that was input to this track is also being simultaneously output. The stereo audio is passed through unaffected by the surround encoding. This is useful for situations where we may want to apply a second [[E4L Source Panner]] to render the audio in multiple positions simultaneously, or if we may wish to add other stereo effects after the first Source Panner and position those distinctly.
 
 ### Chaining Ambisonics Effects
 
