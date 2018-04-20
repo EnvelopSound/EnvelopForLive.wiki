@@ -8,7 +8,7 @@ The release contains a folder with all the Envelop for Live devices. For easy ac
 
 ## Basic Operation
 
-The following intro video offers a quick overview of the Envelop for Live software.
+The following [intro video](http://www.youtube.com/watch?v=iAHzJJhJVSQ) offers a quick overview of the Envelop for Live software.
 
 [![Envelop for Live Software Intro](http://img.youtube.com/vi/iAHzJJhJVSQ/0.jpg)](http://www.youtube.com/watch?v=iAHzJJhJVSQ "Envelop for Live Software Intro")
 
