@@ -10,7 +10,7 @@ _Note: if using macOS High Sierra, you will need to follow [these instructions](
 
 ### Driver Settings
 
-Connect the performance machine to the soundcard via FireWire or USB and use the **RME Fireface Settings** application to check the configuration. Using a sampling rate of ``48000``` is recommended.
+Connect the performance machine to the soundcard via FireWire or USB and use the **RME Fireface Settings** application to check the configuration. Using a sampling rate of ```48000``` is recommended.
 
 [[/media/Midway-Frontend-RME.png|RME Fireface Settings]]
 
