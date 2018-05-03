@@ -14,6 +14,12 @@ Connect the performance machine to the soundcard via FireWire or USB and use the
 
 [[/media/Midway-Frontend-RME.png|RME Fireface Settings]]
 
+### Network Connection
+
+Additionally connect the Ethernet network cable to the frontend machine and open the **System Preferences | Network** panel. Select the **Thunderbolt Ethernet** device and **Configure IPv4** ```Manually``` to use a static **IP Address** of ```10.0.0.6``` with a **Subnet Mask** of ```255.255.255.0```.
+
+[[/media/Midway-Frontend-Network.png|Network]]
+
 ### Ableton Settings
 
 Open Ableton Live 10 and enter the **Audio** tab of the **Preferences** menu. Select the **Fireface UFX** as the **Audio Output Device**. An **In/Out Sample Rate** of ```48000``` is recommended. **Buffer Size** may be selected at your discretion, based upon your available CPU horsepower.
