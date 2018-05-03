@@ -1,4 +1,4 @@
-[Envelop SF at the Midway](http://www.envelop.us/envelop-sf) is configured to be run using two separate machines. The frontend machine is dedicated to the performer and runs Live 10 with the Envelop for Live tools. Typically this is the artist's personal machine with their own installation of Live 10 with their plugins and projects. The backend machine is an iMac permanently installed in the space, dedicated to Ambisonics spatial decoding via standalone Max patch.
+[Envelop SF at the Midway](http://www.envelop.us/envelop-sf) is configured to be run using two separate machines. The frontend machine is dedicated to the performer and runs Live 10 with the Envelop for Live tools. Typically this is the artist's personal machine with their own installation of Live 10 alongside plugins and projects. The backend machine is an iMac permanently installed in the space, dedicated to Ambisonics spatial decoding via standalone Max patch.
 
 ## Performance Machine (Frontend)
 
