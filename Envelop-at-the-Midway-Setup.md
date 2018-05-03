@@ -27,7 +27,7 @@ Click on the **Output Config** button to open the interface channel options. The
 ### E4L Master Bus Configuration
 
 Follow the instructions on the [[Getting Started]] guide to configure an Envelop for Live project. On the [[E4L Master Bus]] device, perform the following actions:
-* Select the **AmbiX** decoder
+* The **Decoder** should be set to ```AmbiX```
 * Configure the **Output Routing** selectors to use channels 15-30 in sequence
 * Disable the **Monitor 1+2** toggle
 * Enable the **LED Control** toggle
@@ -52,7 +52,8 @@ Ensure that the **Input Device** and **Output Device** are both set to use the `
 
 ### Max Patcher
 
-Open the **Live 10 Remote Decoder** shortcut from the desktop. If the shortcut is no longer in place, this patch can be found at ```~/Documents/Max\ 8/Packages/EnvelopForLive/patcher/remote/e4l.remote.midway.maxpat```.
+Open the **Live 10 Remote Decoder** shortcut from the desktop. If the shortcut is not present, the patch lives at:  
+```~/Documents/Max\ 8/Packages/EnvelopForLive/patcher/remote/e4l.remote.midway.maxpat```
 
 The patcher will show the 16 channels of Ambisonics input with a level control, as well as the ability to directly playback a local B-Format file. Make sure that the On/Off toggle is activated.
 
