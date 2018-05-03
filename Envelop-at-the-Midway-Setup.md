@@ -1,6 +1,6 @@
-Envelop at the Midway is configured to be run using two separate machines. The front-end machine is dedicated to the performer and runs Live 10 with the Envelop for Live tools. The back-end machine is dedicated to Ambisonics spatial decoding and runs a standalone Max patch.
+Envelop at the Midway is configured to be run using two separate machines. The frontend machine is dedicated to the performer and runs Live 10 with the Envelop for Live tools. Typically this is the artist's personal machine with their own installation of Live 10 with their plugins and projects. The backend machine is an iMac permanently installed in the space, dedicated to Ambisonics spatial decoding via standalone Max patch.
 
-## Performance Machine (Front-End)
+## Performance Machine (Frontend)
 
 ### Driver Installation
 
@@ -38,7 +38,7 @@ Follow the instructions on the [[Getting Started]] guide to configure an Envelop
 
 Once you have performed these steps, Live 10 will be routing 16 channels of Ambisonics audio out of the ADAT outputs on the Fireface UFX.
 
-## Rendering Machine (Front-End)
+## Rendering Machine (Backend)
 
 The iMac at the Midway is configured to receive 16 channels of Ambisonics audio from the performance machine and decode these to the 32.4 channel system in the Midway using a Max patch. Turn on the iMac and open Max.
 
