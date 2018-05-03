@@ -16,7 +16,7 @@ Connect the performance machine to the soundcard via FireWire or USB and use the
 
 ### Ableton Settings
 
-Open Ableton Live 10 and enter the **Audio** tab of the **Preferences** menu. Select the **Fireface UFX** as the **Audio Output Device**. An **In/Out Sample Rate** of ```48000``` is recommended. ***Buffer Size*** may be selected at your discretion, based upon your available CPU horsepower.
+Open Ableton Live 10 and enter the **Audio** tab of the **Preferences** menu. Select the **Fireface UFX** as the **Audio Output Device**. An **In/Out Sample Rate** of ```48000``` is recommended. **Buffer Size** may be selected at your discretion, based upon your available CPU horsepower.
 
 Click on the **Output Config** button to open the interface channel options. The RME Fireface sends audio to the backend renderer using **Stereo Outputs 15-30**. Make sure that all of these pairs are enabled. Even though we won't be using output 1-2, it is also a best practice to enable **Stereo Output 1-2** (occasionally the soundcard does not initialize properly if the main outputs are not enabled).
 
@@ -55,6 +55,6 @@ Ensure that the **Input Device** and **Output Device** are both set to use the `
 Open the **Live 10 Remote Decoder** shortcut from the desktop. If the shortcut is not present, the patch lives at:  
 ```~/Documents/Max\ 8/Packages/EnvelopForLive/patcher/remote/e4l.remote.midway.maxpat```
 
-The patcher will show the 16 channels of Ambisonics input with a level control, as well as the ability to directly playback a local B-Format file. Make sure that the On/Off toggle is activated.
+The patcher will show the 16 channels of Ambisonics input with a level control, as well as the ability to directly playback a local B-Format file. Make sure that the On/Off toggle is activated, and you're good to go!
 
 [[/media/Midway-Backend-Patcher.png|Midway Remote Patcher]]
