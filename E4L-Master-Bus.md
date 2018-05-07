@@ -6,9 +6,21 @@ The **E4L Master Bus** is also responsible for decoding these 16-channels of Amb
 
 For more detail about the routing implementation see [[Routing Architecture]].
 
-## Metering
+### Metering
 
 The left-most metering section displays the levels of the higher-order ambisonics input signals. A gain control is provided to make adjustments to the input level.
+
+### Recording
+
+Beneath the metering is the recording section. The **E4L Master Bus** can record and save multi-channel AIFF files containing the Ambisonics audio. These files can later be played back using the [[E4L B-Format Sampler]] or other Ambisonics software.
+
+To record Ambisonics audio:
+* First, ensure that Live playback is stopped (the controls are disabled while playback is engaged)
+* Select whether **4** or **16** channels are recored
+* Select whether recording is **B-Format** (Furse-Mulham channel ordering and weighting) or **AmbiX** (ACN channel ordering and SN3D weighting)
+* Click the **Arm** button to prepare for recording - a file chooser will select an output AIFF file
+* Once armed, the device will begin recording as soon as the Live transport begins playback
+* Once the Live transport is stopped, recording will stop and the file will contain Ambisonics audio
 
 ### Decoding
 
