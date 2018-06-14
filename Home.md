@@ -26,6 +26,7 @@ More detailed manuals are available for each of the devices:
 * [[E4L B-Format Convolution Reverb]]
 * [[E4L AuraVerb]]
 * [[E4L Multi-Delay]]
+* [[E4L Brownian Delay]]
 * [[E4L HOA Transform]]
 * [[E4L Meter]]
 
