@@ -22,6 +22,8 @@ To record Ambisonics audio:
 * Once armed, the device will begin recording as soon as the Live transport begins playback
 * Once the Live transport is stopped, recording will stop and the file will contain Ambisonics audio
 
+*Note: only AIFF files are supported. If you choose the WAVE file format in the save file dialog, it will not be written properly. Lack of support for recording multichannel wav files is a long-standing [known issue in Max](https://cycling74.com/forums/sfrecordsfinfo-problem-wmultichannel-wav-files).*
+
 ### Decoding
 
 The **Decoder** drop down menu allows for selection of the decoder type. Default options are available for binaural headphone monitoring, Stereo speakers, Quad speakers, and 8-channel systems. A custom decoder may be loaded for your own particular speaker setup (for custom decoders see [[Implementing a Custom Decoder]]).
