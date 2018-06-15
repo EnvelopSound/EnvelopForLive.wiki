@@ -12,10 +12,12 @@ Nearly every parameter in [EnvelopLX](https://github.com/EnvelopSound/EnvelopLX)
 
 [[/media/enveloplx-oscpath.png|EnvelopLX Parameter OSC Path]]
 
+*Note: OSC paths in EnvelopLX are dynamic and often depend upon the ordering of your channels and patterns (for instance, parameters on channel 1 are all underneath ```/lx/channel/1/```. If you re-order or remove channels and patterns, you will need to update the paths in the **E4L LED Parameter Control**.*
+
 ### Host Specification
 
 At the bottom of the device the appropriate **Host** should be specified, matching the location and port of the [EnvelopLX](https://github.com/EnvelopSound/EnvelopLX) application.
 
 [[/media/enveloplx-osc.png|EnvelopLX OSC]]
 
-*(Note: ```0.0.0.0``` in EnvelopLX corresponds to all addresses, and will receive messages sent to ```localhost``` when running both programs on a single machine.)*
+*Note: ```0.0.0.0``` in EnvelopLX corresponds to all addresses, and will receive messages sent to ```localhost``` when running both programs on a single machine.*
