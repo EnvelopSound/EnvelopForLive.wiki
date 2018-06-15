@@ -38,8 +38,8 @@ More detailed manuals are available for each of the devices:
 
 More detailed manuals are available for each of the LED devices:
 
-* [[E4L LED Midi Relay]]
 * [[E4L LED Parameter Control]]
+* [[E4L LED Midi Relay]]
 
 ## Advanced Usage ##
 
