@@ -24,6 +24,8 @@ Next, within Ableton we need to ensure that the [[E4L Master Bus]] is configured
 
 [[/media/enveloplx-e4lmasterbus.png|E4L Master Bus Setup]]
 
+If you wish to synchronize tempo information between Ableton and EnvelopLX, simply activate the **Sync Tempo** toggle and EnvelopLX's metronome will automatically follow your Ableton project.
+
 ## Audio Metering
 
 EnvelopLX receives two different types of real-time audio metering information from Envelop For Live. Both are shown in the metering section on the left-pane of EnvelopLX.
@@ -41,3 +43,19 @@ The Envelop Source section display real-time meters from individually positioned
 To enable individual source metering, we use the [[E4L Source Panner]]. Whenever **LED Control** is enabled in the [[E4L Master Bus]], the [[E4L Source Panner]] displays an additional **LED** toggle with a drop-down selector that specifies the source number (a single number for mono sources, or an adjacent pair of numbers for stereo sources). Once this toggle is enabled, the metering and position information will be sent to EnvelopLX. Up to 16 distinct sources may be specified.
 
 [[/media/enveloplx-e4lsoucepanner.png|E4L Source Panner configuration]]
+
+## Automating Parameter Changes
+
+The [[E4L LED Parameter Control]] device can be used to record and automate lighting parameter changes from directly within Ableton Live. This can be a powerful artistic tool to create tight coordination between audio and lighting events. Eight virtual controls can be mapped to any EnvelopLX OSC path, such that MIDI mapping or automation created within Ableton will be forwarded to EnvelopLX and control corresponding lighting parameters.
+
+[[/media/E4L-LED-Parameter-Control.png|E4L LED Parameter Control]]
+
+Greater detail is provided in the [[E4L LED Parameter Control]] manual.
+
+## Forwarding MIDI Events
+
+In addition to parameter automation, some EnvelopLX lighting effects are programmed to respond to MIDI events. The [[E4L LED MIDI Relay]] makes it simple to forward MIDI events from Ableton clips directly to the EnvelopLX application. Simply place the device on an Ableton MIDI track and select which types of events you would like to forward.
+
+[[/media/E4L-LED-Midi-Relay.png|E4L LED MIDI Relay]]
+
+Greater detail is provided in the [[E4L LED MIDI Relay]] manual.
