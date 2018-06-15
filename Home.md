@@ -30,6 +30,17 @@ More detailed manuals are available for each of the devices:
 * [[E4L HOA Transform]]
 * [[E4L Meter]]
 
+## Envelop LED Control ##
+
+[EnvelopLX](https://github.com/EnvelopSound/EnvelopLX) is an interactive LED lighting application for Envelop, which enables synchronized control over lighting patterns and animation in LED-enabled Envelop spaces. It also offers a 3D simulation UI, so that lighting effects can be rehearsed and prepared when working outside of a physical Envelop space.
+
+* [[Lighting Control]] - a guide to working with EnvelopLX
+
+More detailed manuals are available for each of the LED devices:
+
+* [[E4L LED Midi Relay]]
+* [[E4L LED Parameter Control]]
+
 ## Advanced Usage ##
 
 Are you an audio developer, or interested in configuring a custom Envelop system?
