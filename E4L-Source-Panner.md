@@ -1,4 +1,4 @@
-[[/media/E4L-Source-Panner.png|E4L Source Panner]]
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Source-Panner.png" alt="E4L Source Panner" height="188" />
 
 The **E4L Source Panner** is the most fundamental spatialization tool in the Envelop for Live arsenal. It takes as input a mono or stereo input signal from a regular Ableton audio bus and spatializes the sound into a 16-channel Ambisonics signal that will be routed to the [[E4L Master Bus]].
 

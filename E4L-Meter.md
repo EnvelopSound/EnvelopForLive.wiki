@@ -1,4 +1,4 @@
-[[/media/E4L-Meter.png|E4L Meter]]
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Meter.png" alt="E4L Meter" height="188" />
 
 The **E4L Meter** is a very basic utility that receives 16 channels of Ambisonics audio from another spatialization device. A **Gain** control adjusts the level of signal sent to the device's output and the meters display the post-fader signals. 
 

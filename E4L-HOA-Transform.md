@@ -1,4 +1,4 @@
-[[/media/E4L-HOA-Transform.png|E4L HOA Transform]]
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-HOA-Transform.png" alt="E4L HOA Transform" height="188" />
 
 The **E4L HOA Transform** is an Ambisonics-domain spatial audio effect which alters the shape and order of an Ambisonics sound field.
 

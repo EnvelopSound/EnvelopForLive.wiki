@@ -1,4 +1,4 @@
-[[/media/E4L-B-Format-Convolution-Reverb.png|E4L B-Format Convolution Reverb]]
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-B-Format-Convolution-Reverb.png" alt="E4L B-Format Convolution Reverb" height="188" />
 
 The **E4L B-Format Convolution Reverb** is an innovative spatial audio effect which applies uses multi-channel convolution to simulate reverberation in a 3D space based upon a B-format impulse response. This devices operates in the Ambisonics domain and must be placed after a spatialization device on the same chain, such as an [[E4L Source Panner]].
 

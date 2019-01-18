@@ -1,4 +1,4 @@
-[[/media/E4L-Master-Bus.png|E4L Master Bus]]
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Master-Bus.png" alt="E4L Master Bus" height="188" />
 
 The **E4L Master Bus** is the central pillar of the Envelop for Live platform. Before using any other Envelop for Live devices, create a dedicated audio track and place an instance of the **E4L Master Bus** on it. The **E4L Master Bus** receives 16 channels of 3-D encoded Ambisonics audio, which are sent by all other E4L devices.
 

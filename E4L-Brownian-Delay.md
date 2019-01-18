@@ -1,4 +1,4 @@
-[[/media/E4L-Brownian-Delay.png|E4L Brownian Delay]]
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Brownian-Delay.png" alt="E4L Brownian Delay" height="188" />
 
 The **E4L Brownian Delay** is a spatial effect that renders 8 copies of a mono input signal with randomized spatial motion in the voices.
 

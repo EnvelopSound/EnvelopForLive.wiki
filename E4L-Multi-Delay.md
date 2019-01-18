@@ -1,4 +1,4 @@
-[[/media/E4L-Multi-Delay.png|E4L Multi-Delay]]
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Multi-Delay.png" alt="E4L Multi-Delay" height="188" />
 
 The **E4L Multi-Delay** is a spatialization effect that takes a mono input signal and creates a cascading delay in 3D space.
 

@@ -1,4 +1,4 @@
-[[/media/E4L-Spinner.png|E4L Spinner]]
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Spinner.png" alt="E4L Spinner" height="188" />
 
 The **E4L Spinner** is a novel spatialization device that automates the movement of a mono sound source in space. The devices automates two types of motion: **Horizontal Spin** and **Vertical Oscillation**.
 

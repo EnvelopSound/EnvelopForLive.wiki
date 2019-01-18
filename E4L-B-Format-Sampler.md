@@ -1,4 +1,4 @@
-[[/media/E4L-B-Format-Sampler.png|E4L B-Format Sampler]]
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-B-Format-Sampler.png" alt="E4L B-Format Sampler" height="188" />
 
 The **E4L B-Format Sampler** enabled playback of an Ambisonics B-Format WAVE file.
 

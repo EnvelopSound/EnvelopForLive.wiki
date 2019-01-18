@@ -27,6 +27,7 @@ More detailed manuals are available for each of the devices:
 * [[E4L AuraVerb]]
 * [[E4L Multi-Delay]]
 * [[E4L Brownian Delay]]
+* [[E4L HOA Scope]]
 * [[E4L HOA Transform]]
 * [[E4L Meter]]
 
