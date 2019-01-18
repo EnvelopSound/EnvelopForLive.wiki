@@ -45,7 +45,7 @@ Engage the **LED Control** switch when working with the [EnvelopLX](https://gith
 
 If **Sync Tempo** is enabled, Ableton's master clock tempo data will also be forwarded to EnvelopLX, enabling tightly-coupled rhythmic lighting effects.
 
-The **LED Setup** menu selects the layout of the lighting columns. Options are available for the column layouts present in the [Envelop SF @ the Midway](http://www.envelop.us/envelop-sf) and the [Envelop Satellite](http://www.envelop.us/envelop-satellite) spaces.
+The **LED Setup** menu selects the layout of the lighting columns. Options are available for the column layouts present in the [Envelop SF](http://www.envelop.us/envelop-sf) and the [Envelop Satellite](http://www.envelop.us/envelop-satellite) spaces.
 
 The **Hostname** field specifies the network host name or IP address of the machine where the EnvelopLX application is running.
 
