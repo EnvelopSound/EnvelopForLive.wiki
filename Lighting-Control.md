@@ -48,7 +48,7 @@ To enable individual source metering, we use the [[E4L Source Panner]]. Whenever
 
 The [[E4L LED Parameter Control]] device can be used to record and automate lighting parameter changes from directly within Ableton Live. This can be a powerful artistic tool to create tight coordination between audio and lighting events. Eight virtual controls can be mapped to any OSC path, such that MIDI mapping or automation created within Ableton will be forwarded to [EnvelopLX](https://github.com/EnvelopSound/EnvelopLX) and control corresponding lighting parameters.
 
-[[/media/E4L-LED-Parameter-Control.png|E4L LED Parameter Control]]
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-LED-Parameter-Control.png" alt="E4L LED Parameter Control" height="188" />
 
 Greater detail is provided in the [[E4L LED Parameter Control]] manual.
 
@@ -56,6 +56,6 @@ Greater detail is provided in the [[E4L LED Parameter Control]] manual.
 
 In addition to parameter automation, some [EnvelopLX](https://github.com/EnvelopSound/EnvelopLX) lighting effects are programmed to respond to MIDI events. The [[E4L LED MIDI Relay]] makes it simple to forward MIDI events from Ableton clips directly to the EnvelopLX application. Simply place the device on an Ableton MIDI track and select which types of events you would like to forward.
 
-[[/media/E4L-LED-Midi-Relay.png|E4L LED MIDI Relay]]
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-LED-Midi-Relay.png" alt="E4L LED MIDI Relay" height="188" />
 
 Greater detail is provided in the [[E4L LED MIDI Relay]] manual.

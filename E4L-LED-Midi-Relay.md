@@ -1,4 +1,4 @@
-[[/media/E4L-LED-Midi-Relay.png|E4L LED MIDI Relay]]
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-LED-Midi-Relay.png" alt="E4L LED MIDI Relay" height="188" />
 
 The **E4L LED MIDI Relay** forward MIDI events from Ableton session clips or arrangement to the [EnvelopLX](https://github.com/EnvelopSound/EnvelopLX) application in real-time. Three checkboxes enable selection of which types of MIDI events are forwarded: **Notes**, **Control Change** and **Pitch Bend** messages. The **MIDI Output Channel** field determines which channel MIDI events are sent on.
 

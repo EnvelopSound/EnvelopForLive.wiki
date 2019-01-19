@@ -1,4 +1,4 @@
-[[/media/E4L-LED-Parameter-Control.png|E4L LED Parameter Control]]
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-LED-Parameter-Control.png" alt="E4L LED Parameter Control" height="188" />
 
 The **E4L LED Parameter Control** devices enables tight coupling and automation of lighting effects between Ableton Live and the [EnvelopLX](https://github.com/EnvelopSound/EnvelopLX) application.
 
