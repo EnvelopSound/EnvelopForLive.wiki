@@ -17,18 +17,30 @@ E4L makes use of the advanced routing capabilities in [Live 10](https://www.able
 
 ## Envelop for Live Devices ##
 
-More detailed manuals are available for each of the devices:
+More detailed manuals are available for each of the devices.
 
+**E4L Core**
 * [[E4L Master Bus]]
+
+**Panners + Sources**
 * [[E4L Source Panner]]
+* [[E4L Mono Panner]]
+* [[E4L Stereo Panner]]
+* [[E4L Quad Panner]]
 * [[E4L Spinner]]
 * [[E4L B-Format Sampler]]
+
+**Delay + Reverb Effects**
 * [[E4L B-Format Convolution Reverb]]
 * [[E4L AuraVerb]]
 * [[E4L Multi-Delay]]
 * [[E4L Brownian Delay]]
-* [[E4L HOA Scope]]
+* [[E4L Delay Boids]]
+
+**HOA Utilities and Effects**
+* [[E4L Spatial Slicer]]
 * [[E4L HOA Transform]]
+* [[E4L HOA Scope]]
 * [[E4L Meter]]
 
 ## Envelop LED Control ##
