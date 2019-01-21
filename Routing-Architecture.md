@@ -10,7 +10,7 @@ To make clear how audio is being routed, every E4L device includes a vertical st
 
 Let's start by looking at the most important routing element, the [[E4L Master Bus]].
 
-[[/media/E4L-Master-Bus-Input.png|E4L Master Bus]]
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Master-Bus-Input.png" alt="E4L Master Bus Input" height="188" />
 
 Note the left-section of the [[E4L Master Bus]]. The blue text in this device shows us that the [[E4L Master Bus]] is receiving 16 channels of ambisonics audio from a special internal bus. The key thing to understand is that this device is not just listening to the stereo input of the Ableton track. Instead, it directly monitors and decodes the E4L bus. We'll come back to this device later.
 
@@ -18,7 +18,7 @@ Note the left-section of the [[E4L Master Bus]]. The blue text in this device sh
 
 The second most important operation is the conversion of stereo input audio into the Ambisonics domain. Take a look at the routing sections in the [[E4L Source Panner]].
 
-[[/media/E4L-Source-Panner-IO.png|E4L Source Panner]]
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Source-Panner-IO.png" alt="E4L Source Panner I/O" height="188" />
 
 **Input.** The left side shows us that this device is receiving stereo audio (channels 1 + 2) from the normal Ableton bus. There is nothing special about this behavior - any chain of normal Ableton audio and effects sitting before this device will send stereo audio to the input of this device.
 
@@ -30,7 +30,7 @@ The second most important operation is the conversion of stereo input audio into
 
 A third routing option is available for E4L effects that do their processing in the 16-channel higher-order ambisonics domain. These effects utilize a _Chain_ routing option which forwards the 16-channel bus from one device to a second device.
 
-[[/media/E4L-Chain.png|E4L Device Chain]]
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Chain.png" alt="E4L Device Chain" height="188" />
 
 In this example, we have an [[E4L Source Panner]] followed by an [[E4L Meter]]. Instead of sending its output to the [[E4L Master Bus]], the [[E4L Source Panner]] is set to chain mode. The yellow text that the 16 channels of ambisonics audio from this device are being sent down the device chain, and received by the next E4L device on the track. Note that this is done **independently** of the stereo audio, which is also passed in parallel.
 
@@ -42,7 +42,7 @@ _Note that the final E4L device in an effects chain **must** route its audio to 
 
 ### Decoder Outputs
 
-[[/media/E4L-Master-Bus-Output.png|E4L Master Bus Output]]
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Master-Bus-Output.png" alt="E4L Master Bus Output" height="188" />
 
 The [[E4L Master Bus]] has a special output section that routes the outputs of an ambisonics decoder. The channels in these dropdown menus correspond to the sound card outputs enabled by Ableton's _Audio Output Devices_ preference. This example shows the Octo decoder being routed to soundcard outputs 1-8.
 

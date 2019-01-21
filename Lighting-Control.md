@@ -22,7 +22,7 @@ The first step is to ensure that OSC input is enabled. Click on the **OSC + MIDI
 
 Next, within Ableton we need to ensure that the [[E4L Master Bus]] is configured to send OSC messages to [EnvelopLX](https://github.com/EnvelopSound/EnvelopLX). All that is required here is to enable the **LED Control** toggle. In the **Hostname** field you should enter the IP address of the machine that is running the [EnvelopLX](https://github.com/EnvelopSound/EnvelopLX) software. When running both programs on the same machine, the value should be left as the default ```localhost```.
 
-[[/media/enveloplx-e4lmasterbus.png|E4L Master Bus Setup]]
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/enveloplx-e4lmasterbus.png" alt="E4L Master Bus Setup" height="188" />
 
 If you wish to synchronize tempo information between Ableton and [EnvelopLX](https://github.com/EnvelopSound/EnvelopLX), simply activate the **Sync Tempo** toggle and EnvelopLX's metronome will automatically follow your Ableton project.
 
@@ -42,7 +42,7 @@ The **Envelop Source** section display real-time meters from individually positi
 
 To enable individual source metering, we use the [[E4L Source Panner]]. Whenever **LED Control** is enabled in the [[E4L Master Bus]], the [[E4L Source Panner]] displays an additional **LED** toggle with a drop-down selector that specifies the source number (a single number for mono sources, or an adjacent pair of numbers for stereo sources). Once this toggle is enabled, the metering and position information will be sent to EnvelopLX. Up to 16 distinct sources may be specified.
 
-[[/media/enveloplx-e4lsoucepanner.png|E4L Source Panner configuration]]
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/enveloplx-e4lsoucepanner.png" alt="E4L Source Panner configuration" height="188" />
 
 ## Automating Parameter Changes
 
