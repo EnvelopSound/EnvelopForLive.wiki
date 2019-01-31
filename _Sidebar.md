@@ -1,1 +1,1 @@
-[Envelop](http://www.envelop.us/) is a non-profit organization that amplifies the unifying power of music through immersive listening spaces and open source spatial audio software.
+[Envelop](http://www.envelop.us/) is a nonprofit organization that amplifies the unifying power of music through immersive listening spaces and open source spatial audio software.
