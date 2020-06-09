@@ -1,6 +1,6 @@
 [[/media/E4L-banner.png|Envelop for Live]]
 
-[Envelop](http://envelop.us) Envelop’s mission is to unite people through communal immersive listening. 
+The mission of [Envelop](http://envelop.us) is to unite people through communal immersive listening. 
 We provide a space for listening that allows anyone to feel connection, joy and love. Our immersive audio venues envelop the audience with 32 speakers, amplifying the profound experience of listening together. We host immersive sound experiences that range from live performances and listening parties, to wellness events and educational workshops that feature Envelop for Live our free and open-source immersive audio software tools. Our listening spaces include Envelop SF, Envelop SLC, Envelop Stream, an online space, and Envelop Pop-up, a portable space that can go anywhere. In over five-hundred events and thousands of community members, we have witnessed the simple and joyful act of immersive listening unite neighbors and heal divides.
 
 Envelop for Live (E4L) is an open-source audio production framework for spatial audio composition and performance. Envelop for Live operates within the music production environment of Ableton Live 10 and Max for Live. Envelop for Live is designed to be a highly modular, flexible platform for artists to compose and perform spatial audio, and for developers to create new kinds of audio effects for the Ambisonics domain.
