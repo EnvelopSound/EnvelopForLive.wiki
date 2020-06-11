@@ -48,9 +48,15 @@ The [[E4L Master Bus]] has a special output section that routes the outputs of a
 
 Note the special **Monitor 1+2** toggle. If this toggle is engaged, then the first and second outputs from the decoder will be forwarded to Ableton's main stereo bus. This is useful when using the Binaural decoder with no special output routings activated. If you have enabled Output Routings in the master bus, it is best to disable the monitor switch.
 
-**Decoder Channel Ordering:**
+**Decoder Channel Ordering**
 - _Stereo_: L, R
 - _Quad_: L, R, rear R, rear L
 - _Octo_: Clockwise starting from front left
 - _5.1_: SMPTE order - L, R, C, LFE, Ls, Rs
 - _7.1_: SMPTE order - L, R, C, LFE, Ls, Rs, Lss, Rss
+
+**Custom Decoder Development**
+
+Custom decoder development is available as a service, for inquiries contact: info@envelop.us
+
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/2020_Envelop-E4L+ESF-4.1-Binaural-All.png" alt="E4L Master Bus Input" />
