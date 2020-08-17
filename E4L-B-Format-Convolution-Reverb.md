@@ -15,3 +15,8 @@ The **Dry/Wet** control adjusts the relative balance of the **Dry** and **Wet** 
 The diagram below indicates the DSP signal routing:
 
 [[/media/E4L-B-Format-Convolution-Reverb-DSP.png|E4L B-Format Convolution Reverb DSP Diagram]]
+
+### Impulse Responses
+
+Some B-format impulse responses, separated into WXYZ mono components are available:
+[B-format impulse responses](https://www.dropbox.com/s/0vd58mkgmle5iii/WXYZ%20B-format%20IRs.zip?dl=0)
