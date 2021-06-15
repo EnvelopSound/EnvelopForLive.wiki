@@ -60,4 +60,5 @@ More detailed manuals are available for each of the LED devices:
 Are you an audio developer, or interested in configuring a custom Envelop system?
 
 * [[Implementing a Custom Decoder]]
+* [[Routing Inter Application Ambisonics]]
 * [[Building an E4L Device]]
