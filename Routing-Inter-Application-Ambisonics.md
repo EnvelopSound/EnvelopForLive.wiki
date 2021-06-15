@@ -1,0 +1,1 @@
+If you wish to process Ambisonics domain audio in a separate application on your local machine, you may wish to take advantage of a program like [Loopback](https://rogueamoeba.com/loopback/) to send 16-channels of 3rd-order Ambisonics out of the [[E4L Master Bus]] to a separate program.
