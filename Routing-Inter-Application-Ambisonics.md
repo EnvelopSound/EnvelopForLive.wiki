@@ -22,7 +22,7 @@ In this example, we will use standalone Max as the target application to receive
 
 Finally, here is an example of a simple Max patch which monitors the input levels of all 16 channels of 3rd-order Ambisonics being sent by the [[E4L Master Bus]]. Any additional processing may be performed here.
 
-[[/media/E4L-Loopback-Max-Monitor.png.png|E4L Loopback]]
+[[/media/E4L-Loopback-Max-Monitor.png|E4L Loopback]]
 
 This technique may be used in various ways to send Ambisonics audio to other applications. For example, you might send Ambisonics to a multi-channel DAW like Reaper to perform additional Ambisonics processing with multi-channel Ambisonics VST plugins.
 
