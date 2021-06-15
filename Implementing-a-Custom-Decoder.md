@@ -17,7 +17,7 @@ Note that decoder patches should _not_ use the **adc~** or **dac~** objects. The
 
 ### Remote Decoding
 
-If you are using a system with a high number of output channels, it may be preferable to decode the Ambisonics signal on a separate process or machine. For this situation, use the **AmbiX** decoder (**e4l.decoder.ambisonics**) to route the AmbiX-format Ambisonics audio out of Ableton Live 10 to a separate machine (or another local process, using a utility like [Loopback](https://rogueamoeba.com/loopback/)) or [JACK](http://jackaudio.org/).
+If you are using a system with a high number of output channels, it may be preferable to decode the Ambisonics signal on a separate process or machine. For this situation, use the **AmbiX** decoder (**e4l.decoder.ambisonics**) to route the AmbiX-format Ambisonics audio out of Ableton Live 10 to a separate machine (or another local process, using a utility like [Loopback](https://rogueamoeba.com/loopback/) or [JACK](http://jackaudio.org/)).
 
 The separate process may be written in Max, or any other programming language capable of operating on audio streams with low latency.
 
