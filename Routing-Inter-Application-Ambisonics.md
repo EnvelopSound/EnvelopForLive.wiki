@@ -24,6 +24,6 @@ Finally, here is an example of a simple Max patch which monitors the input level
 
 [[/media/E4L-Loopback-Max-Monitor.png|E4L Loopback]]
 
-This technique may be used in various ways to send Ambisonics audio to other applications. For example, you might send Ambisonics to a multi-channel DAW like Reaper to perform additional Ambisonics processing with multi-channel Ambisonics VST plugins.
+This technique may be used in various ways to send Ambisonics audio to other applications. For example, you may have your own custom decoder in an application like Max, which processes the Ambisonics signal and routes audio to many output devices. Or you might send Ambisonics to a multi-channel DAW like Reaper to perform additional Ambisonics processing with multi-channel Ambisonics VST plugins.
 
 
