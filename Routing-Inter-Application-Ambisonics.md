@@ -7,6 +7,7 @@ To work with Loopback, create a Loopback pass-through device with 16 Output Chan
 Next, set the audio output of Ableton to your Loopback device, and ensure that all 16 output channels are enabled.
 
 [[/media/E4L-Loopback-Ableton-Preferences.png|E4L Loopback]]
+
 [[/media/E4L-Loopback-Ableton-Output-Config.png|E4L Loopback]]
 
 In the [[E4L Master Bus]], set the **Decoder** to __AmbiX__. Disable the **Monitor 1+2** switch, and set the **Output Routing** fields such that all outputs are routed to Ableton output pairs 1-16.
@@ -16,6 +17,7 @@ In the [[E4L Master Bus]], set the **Decoder** to __AmbiX__. Disable the **Monit
 In this example, we will use standalone Max as the target application to receive Ambisonics from Envelop. First, we set the Max Audio settings to use the **Envelop Ambisonics** device that we created with Loopback.
 
 [[/media/E4L-Loopback-Max-Audio-Status.png|E4L Loopback]]
+
 [[/media/E4L-Loopback-Max-IO-Settings.png|E4L Loopback]]
 
 Finally, here is an example of a simple Max patch which monitors the input levels of all 16 channels of 3rd-order Ambisonics being sent by the [[E4L Master Bus]]. Any additional processing may be performed here.
