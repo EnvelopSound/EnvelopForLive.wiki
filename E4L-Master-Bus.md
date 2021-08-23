@@ -17,7 +17,7 @@ Beneath the metering is the recording section. The **E4L Master Bus** can record
 To record Ambisonics audio:
 * First, ensure that Live playback is stopped (the controls are disabled while playback is engaged)
 * Select whether **4** or **16** channels are recorded
-* Select whether recording is **B-Format** (Furse-Mulham channel ordering and weighting) or **AmbiX** (ACN channel ordering and SN3D weighting)
+* Select whether recording is **FuMa** (Furse-Mulham channel ordering and weighting) or **AmbiX** (ACN channel ordering and SN3D weighting)
 * Click the **Arm** button to prepare for recording - a file chooser will select an output AIFF file
 * Once armed, the device will begin recording as soon as the Live transport begins playback
 * Once the Live transport is stopped, recording will stop and the file will contain Ambisonics audio
