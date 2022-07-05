@@ -22,6 +22,7 @@ More detailed manuals are available for each of the devices.
 
 **E4L Core**
 * [[E4L Master Bus]]
+* [[E4L Stem Export]]
 
 **Panners + Sources**
 * [[E4L Source Panner]]
