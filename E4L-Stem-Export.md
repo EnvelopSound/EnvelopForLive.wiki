@@ -29,17 +29,17 @@ Use the **Stem Channels** dropdown to choose how many stems you wish to export. 
 One typical workflow is to use the *AmbiX* decoder setting with 16 stem channels to create a full 3rd-order Ambisonics render of your project.  The 8 separate stems may be merged using the following Terminal command with `ffmpeg` from the folder where your stems were exported.
 
 ```
-% NAME="<file name prefix>"; ffmpeg \
-  -i "$NAME E4L Stem 1-2.wav" \
-  -i "$NAME E4L Stem 3-4.wav" \
-  -i "$NAME E4L Stem 5-6.wav" \
-  -i "$NAME E4L Stem 7-8.wav" \
-  -i "$NAME E4L Stem 9-10.wav" \
-  -i "$NAME E4L Stem 11-12.wav" \
-  -i "$NAME E4L Stem 13-14.wav" \
-  -i "$NAME E4L Stem 15-16.wav" \
-  -filter_complex "[0:a][1:a][2:a][3:a][4:a][5:a][6:a][7:a] amerge=inputs=8[a]" \
-  -map "[a]" output.wav
+NAME="<file name prefix>"; ffmpeg \
+ -i "$NAME E4L Stem 1-2.wav" \
+ -i "$NAME E4L Stem 3-4.wav" \
+ -i "$NAME E4L Stem 5-6.wav" \
+ -i "$NAME E4L Stem 7-8.wav" \
+ -i "$NAME E4L Stem 9-10.wav" \
+ -i "$NAME E4L Stem 11-12.wav" \
+ -i "$NAME E4L Stem 13-14.wav" \
+ -i "$NAME E4L Stem 15-16.wav" \
+ -filter_complex "[0:a][1:a][2:a][3:a][4:a][5:a][6:a][7:a] amerge=inputs=8[a]" \
+ -map "[a]" output.wav
 ```
 
 The resulting `output.wav` is a single 16-channel 3rd-order Ambisonics file.
