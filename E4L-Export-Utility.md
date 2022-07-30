@@ -26,6 +26,8 @@ Use the **Export Channels** dropdown to choose how many channels you wish to exp
 
 ### Merging Output Channels
 
+#### FFmpeg
+
 One typical workflow is to use the *AmbiX* decoder setting with 16 export channels to create a full 3rd-order Ambisonics render of your project.  The 8 separate stereo files may be merged using the following Terminal command with `ffmpeg` from the folder where your project was exported.
 
 ```
@@ -43,6 +45,22 @@ NAME="<file name prefix>"; ffmpeg \
 ```
 
 The resulting `output.wav` is a single 16-channel 3rd-order Ambisonics file.
+
+#### Audacity
+
+If you do not feel comfortable with using the command-line `ffmpeg` command, you can use the free, cross-platform [Audacity](https://www.audacityteam.org/) software to merge the stereo files instead, using the following steps:
+
+1. Import all 8 stereo files into a new Audacity project so that they are increasingly ordered, e.g., E4L Stem 1-2, E4L Stem 3-4, etc.
+2. For all eight stereo tracks, open the menu (downward caret) on each track and select `Split Stereo Track`. You should now have 16 mono tracks in your project.
+3. Open Audacity Preferences, click `Import / Export`, and ensure `Use Advanced Mixing Options` is selected.
+
+<img width="787" alt="image" src="https://user-images.githubusercontent.com/1270126/181921182-cdbfee5b-8854-41c2-a6e7-41b0cfab6cab.png">
+
+4. Select Export -> Export as WAV, and type a new file name. When you click Save, you will be presented with an option to export all 16 tracks, like so:
+
+<img width="633" alt="image" src="https://user-images.githubusercontent.com/1270126/181923421-b629b20a-0d70-4f24-b39f-4a004be87891.png">
+
+The resulting output file is a single 16-channel 3rd-order Ambisonics file.
 
 ### Cleanup
 
