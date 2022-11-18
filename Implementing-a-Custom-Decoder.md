@@ -15,6 +15,12 @@ For an example of a very straightforward single-plane decoder, look at the **e4l
 
 Note that decoder patches should _not_ use the **adc~** or **dac~** objects. The decoder runs inside the [[E4L Master Bus]] device and uses Ableton's Max for Live plugin routing for input and output. The **adc~** and **dac~** objects will not operate as expected in this environment.
 
+### Loading Your Decoder
+
+To load your custom decoder in the [[E4L Master Bus]] device, choose the *Custom...* option in the Decoder dropdown. A file chooser dialog box will open, allowing you to select your own custom `.maxpat` file with a decoder implementation.
+
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Master-Bus-Custom-Decoder.png" alt="E4L Master Bus Custom Decoder" height="203" />
+
 ### Remote Decoding
 
 If you are using a system with a high number of output channels, it may be preferable to decode the Ambisonics signal on a separate process or machine. For this situation, use the **AmbiX** decoder (**e4l.decoder.ambisonics**) to route the AmbiX-format Ambisonics audio out of Ableton Live 10 to a separate machine (or another local process, using a utility like [Loopback](https://rogueamoeba.com/loopback/) or [JACK](http://jackaudio.org/)).
