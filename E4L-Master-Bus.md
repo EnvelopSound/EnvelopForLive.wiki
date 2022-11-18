@@ -32,12 +32,18 @@ When the **Monitor 1+2** switch is engaged, outputs 1+2 of the selected decoder 
 
 Note that when using this setting with a Binaural decoder, you may leave all the **Output Routings** set to *No Output*.
 
-**Decoder Channel Ordering:**
+**Decoder Channel Ordering**
 - _Stereo_: L, R
 - _Quad_: L, R, rear R, rear L
 - _Octo_: Clockwise starting from front left
 - _5.1_: SMPTE order - L, R, C, LFE, Ls, Rs
 - _7.1_: SMPTE order - L, R, C, LFE, Ls, Rs, Lss, Rss
+
+**Loading a Custom Decoder**
+
+To load a custom decoder, choose the *Custom...* option in the Decoder dropdown. A file chooser dialog box will open, allowing you to select your own custom `.maxpat` file with a decoder implementation (see [[Implementing a Custom Decoder]]).
+
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Master-Bus-Custom-Decoder.png" alt="E4L Master Bus Custom Decoder" height="203" />
 
 ### LED Control
 
