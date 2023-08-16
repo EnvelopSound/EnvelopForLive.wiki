@@ -1,3 +1,7 @@
+```diff
+- NOTE: E4L AuraVerb is presently an unsupported device. It does not run on Apple Silicon. -
+```
+
 <img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-AuraVerb.png" alt="E4L AuraVerb" height="188" />
 
 The **E4L AuraVerb** is a first-order spatial effect that takes a mono or stereo input signal and renders a 1st-order Ambisonics spatial reverb. The output of the device is 100% wet with a level control - no dry signal is passed through. Therefore, it is typically best to use this device in combination with an [[E4L Source Panner]] earlier in the chain, for the dry source.
