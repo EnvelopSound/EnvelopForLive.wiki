@@ -1,3 +1,7 @@
+```diff
+- NOTE: E4L Delay Boids is presently an unsupported device. It does not run on Apple Silicon. -
+```
+
 <img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Delay-Boids.png" alt="E4L Delay Boids" />
 
 The **E4L Delay Boids** is a advanced spatialization effect that renders many delayed copies of an ambisonics signal into the sound field.
