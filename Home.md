@@ -36,6 +36,7 @@ More detailed manuals are available for each of the devices.
 * [[E4L B-Format Convolution Reverb]]
 * [[E4L Multi-Delay]]
 * [[E4L Brownian Delay]]
+* [[E4L Delay Boids]]
 
 **HOA Utilities and Effects**
 * [[E4L Spatial Slicer]]
@@ -43,10 +44,8 @@ More detailed manuals are available for each of the devices.
 * [[E4L HOA Scope]]
 * [[E4L Meter]]
 
-**Legacy Devices (unsupported on Apple Silicon)**
+**Legacy Devices (currently unsupported on Apple Silicon)**
 * [[E4L AuraVerb]]
-* [[E4L Delay Boids]]
-
 
 ## Envelop LED Control ##
 
