@@ -46,14 +46,19 @@ _Note that the final E4L device in an effects chain **must** route its audio to 
 
 The [[E4L Master Bus]] has a special output section that routes the outputs of an ambisonics decoder. The channels in these dropdown menus correspond to the sound card outputs enabled by Ableton's _Audio Output Devices_ preference. This example shows the Octo decoder being routed to soundcard outputs 1-8.
 
-Note the special **Monitor 1+2** toggle. If this toggle is engaged, then the first and second outputs from the decoder will be forwarded to Ableton's main stereo bus. This is useful when using the Binaural decoder with no special output routings activated. If you have enabled Output Routings in the master bus, it is best to disable the monitor switch.
+Note the special **Monitor 1+2** toggle. If this toggle is engaged, then the first and second outputs from the decoder will be forwarded to Ableton's main stereo bus. This is useful when using a Binaural decoder with no special output routings activated. If you have enabled Output Routings in the master bus, it is best to disable the monitor switch.
+
+Click the round button to the right of the Decoder section label to open up a UI window for the decoder, which will indicate the channel ordering and output metering (not necessarily available for all custom decoders).
 
 **Decoder Channel Ordering**
 - _Stereo_: L, R
-- _Quad_: L, R, rear R, rear L
-- _Octo_: Clockwise starting from front left
+- _Quad_: L, R, Rrs, Lrs, LFE
+- _Octo_: Clockwise starting from front left, LFE
 - _5.1_: SMPTE order - L, R, C, LFE, Ls, Rs
 - _7.1_: SMPTE order - L, R, C, LFE, Ls, Rs, Lss, Rss
+- _7.1.4_: L, R, C, LFE, Ls, Rs, Lrs, Rrs, Ltf, Ltr, Rtf, Rtr
+- _9.1_: L, R, C, LFE, Ls, Rs, HL, HR, HLs, HRs
+- _13.1_: L, R, C, LFE, Ls, Rs, Lss, Rss, HL, HR, HC, HLs, HRs, VOG
 
 **Custom Decoder Development**
 

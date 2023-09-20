@@ -2,7 +2,7 @@
 
 The **E4L Master Bus** is the central pillar of the Envelop for Live platform. Before using any other Envelop for Live devices, create a dedicated audio track and place an instance of the **E4L Master Bus** on it. The **E4L Master Bus** receives 16 channels of 3-D encoded Ambisonics audio, which are sent by all other E4L devices.
 
-The **E4L Master Bus** is also responsible for decoding these 16-channels of Ambisonics audio into a selected output format. These outputs may be routed to dedicated soundcard outputs, or monitored via Ableton's main stereo bus. Additionally, the device may be configured to route metadata to the [EnvelopLX](https://github.com/envelopSound/EnvelopLX) LED application.
+The **E4L Master Bus** is also responsible for decoding these 16-channels of Ambisonics audio into a selected output format. These outputs may be routed to dedicated soundcard outputs, or monitored via Ableton's main stereo bus. Additionally, the device may be configured to route metadata via OSC to the [EnvelopLX](https://github.com/envelopSound/EnvelopLX) LED application or other OSC-compatible applications.
 
 For more detail about the routing implementation see [[Routing Architecture]].
 
@@ -45,15 +45,27 @@ To load a custom decoder, choose the *Custom...* option in the Decoder dropdown.
 
 <img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Master-Bus-Custom-Decoder.png" alt="E4L Master Bus Custom Decoder" height="203" />
 
-### LED Control
+### OSC Output
 
-Engage the **LED Control** switch when working with the [EnvelopLX](https://github.com/envelopSound/EnvelopLX) lighting control application. If enabled, an additional decoding stage is performed to compute gain levels for each of eight lighting columns.
+Engage the **OSC Output** switch when working with the [EnvelopLX](https://github.com/envelopSound/EnvelopLX) lighting control application. If enabled, an additional decoding stage is performed to compute gain levels for each of eight lighting columns.
 
-If **Sync Tempo** is enabled, Ableton's master clock tempo data will also be forwarded to EnvelopLX, enabling tightly-coupled rhythmic lighting effects.
+Immediately beneath this is a toggle switch to select between _Legacy_ and _ADM-OSC_ protocols. [ADM-OSC](https://immersive-audio-live.github.io/ADM-OSC/) is an emerging standardized protocol for communicating sound object metadata between applications.
 
-The **LED Setup** menu selects the layout of the lighting columns. Options are available for the column layouts present in the [Envelop SF](http://www.envelop.us/envelop-sf) and the [Envelop Satellite](http://www.envelop.us/envelop-satellite) spaces.
+If **Sync** is enabled, Ableton's master clock tempo data will also be forwarded to EnvelopLX, enabling tightly-coupled rhythmic lighting effects.
 
-The **Hostname** field specifies the network host name or IP address of the machine where the EnvelopLX application is running.
+The **Column Meters** menu selects the layout of the lighting columns. Options are available for the column layouts present in the [Envelop SF](http://www.envelop.us/envelop-sf) and the [Envelop Satellite](http://www.envelop.us/envelop-satellite) spaces.
+
+The **Host** and **Port** fields specify the network hostname/IP and port number of the machine where OSC will be received.
+
+**OSC Message Format**
+
+- Legacy source position: `/envelop/source/# aed 45. 0. 1.` (azimuth is clockwise)
+- ADM-OSC source position: `/adm/obj/#/aed -45. 0. 1.` (note that azimuth is counter-clockwise)
+- ADM-OSC source gain: `/envelop/source/1 aed -45. 0. 1.` (note that azimuth is counter-clockwise)
+- Envelop source meter `/envelop/meter/source/1 -48` (metering in Ableton dB format)
+- Envelop column decode meter `/envelop/meter/decode -48 -48 -48 -48 -48 -48 -48 -48` (list of floats in column order, Ableton dB format)
+- Envelop sync BPM: `/envelop/tempo/bpm 120.`
+- Envelop sync beat: `/envelop/tempo/beat 1` (per-bar indexed starting at 1, e.g. 1-4 for 4/4 time signature)
 
 ### Output Routing
 

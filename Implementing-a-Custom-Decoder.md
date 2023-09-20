@@ -19,7 +19,7 @@ Note that decoder patches should _not_ use the **adc~** or **dac~** objects. The
 
 To load your custom decoder in the [[E4L Master Bus]] device, choose the *Custom...* option in the Decoder dropdown. A file chooser dialog box will open, allowing you to select your own custom `.maxpat` file with a decoder implementation.
 
-<img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Master-Bus-Custom-Decoder.png" alt="E4L Master Bus Custom Decoder" height="203" />
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Master-Bus-Custom-Decoder.png" alt="E4L Master Bus Custom Decoder" height="266" />
 
 ### Remote Decoding
 

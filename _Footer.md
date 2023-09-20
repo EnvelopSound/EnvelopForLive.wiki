@@ -1,1 +1,1 @@
-&copy; 2022 [Envelop](http://www.envelop.us/), a 501(c)(3) nonprofit organization.
+&copy; 2023 [Envelop](http://www.envelop.us/), a 501(c)(3) nonprofit organization.
