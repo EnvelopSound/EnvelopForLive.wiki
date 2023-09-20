@@ -32,6 +32,12 @@ The **In &rarr;** button can be used to toggle visibility of the 16 discrete inp
 
 The **Active** button controls whether this input source is active or not.
 
-The **Azim** knob specifies an azimuth offset that will be applied to this sound source. The final position of this sound source will be computed as **Global Azim** + **Azim Scale** &times; **Source Azim**.
+The **Azim** knob specifies an azimuth offset that will be applied to this sound source. The final position of this sound source will be computed as **Global Azim** + **Scale Azim** &times; **Source Azim**.
 
 The **Elev** and **Rad** knobs behave similarly, used to specify offsets that will be scaled and combined with the global position to determine the final position for this source.
+
+### Audio Routing
+
+Sources 1/2 for this panner will be received from the **Track In**, the same as any other Ableton device. Inputs 3-16 may be routed from other Ableton tracks using the **Audio To** control, as indicated below.
+
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Multi-Panner-Routing.png" alt="E4L Multi Panner" height="172" />
