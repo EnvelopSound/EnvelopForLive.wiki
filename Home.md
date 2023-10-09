@@ -30,6 +30,7 @@ More detailed manuals are available for each of the devices.
 * [[E4L Stereo Panner]]
 * [[E4L Quad Panner]]
 * [[E4L Multi-Panner]]
+* [[E4L Omni Panner]]
 * [[E4L Source Panner]]
 * [[E4L Spinner]]
 * [[E4L B-Format Sampler]]
