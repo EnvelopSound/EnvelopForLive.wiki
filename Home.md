@@ -23,6 +23,7 @@ More detailed manuals are available for each of the devices.
 **E4L Core**
 * [[E4L Master Bus]]
 * [[E4L Export Utility]]
+* [[E4L Aux Send and Return]]
 
 **Panners + Panners**
 * [[E4L Mono Panner]]

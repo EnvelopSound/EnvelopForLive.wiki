@@ -1,6 +1,6 @@
 <img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Aux-Send.png" alt="E4L Aux Send" height="188" />
 
-<img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Aux-Return.png" alt="E4L Aux Send" height="188" />
+<img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Aux-Return.png" alt="E4L Aux Return" height="188" />
 
 The **E4L Aux Send** and **E4L Aux Return** are core utility devices used to route 3rd-order Ambisonics domain audio between different tracks in the Ableton mixer. By default, E4L devices route audio to the [[E4L Master Bus]]. But in certain situations it is useful to creates submixes, e.g. applying a shared reverb to multiple sources, or applying an HOA transform to a group of elements.
 
