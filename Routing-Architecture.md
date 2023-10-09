@@ -45,7 +45,7 @@ _Note that the final E4L device in an effects chain **must** route its audio to 
 <img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Routing-Aux-Send.png" alt="E4L Aux Send" height="188" />
 <img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Routing-Aux-Return.png" alt="E4L Aux Return" height="188" />
 
-In cases where you wish to process a number of E4L tracks as a submix before receiving them at the [[E4L Master Bus]], it is possible to use the [[E4L Aux Send and Return]] devices to route and submix 16-channel 3rd-order Ambisonics audio across different Ableton tracks. These devices indicate their routing in the same manner as other E4L devices, with "E4L Master" replaced by "E4L Aux".
+In cases where you wish to process a number of E4L tracks as a submix before receiving them at the [[E4L Master Bus]], it is possible to use the [[E4L Aux Send and Return]] devices to route and submix 16-channel 3rd-order Ambisonics audio across separate Ableton tracks. These devices indicate their routing in the same manner as other E4L devices.
 
 ### Decoder Outputs
 
