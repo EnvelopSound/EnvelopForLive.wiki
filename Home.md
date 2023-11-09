@@ -14,6 +14,7 @@ Help us sustain E4L by contributing to Envelop &mdash; [become an Envelop Member
 * [Create an Envelop Account to join our newsletter](https://envelop.us/auth)
 * [Join the E4L Facebook Group for questions, tips, etc.](https://www.facebook.com/groups/E4LUsers)
 
+
 ## Getting Started ##
 
 E4L makes use of the advanced routing capabilities in [Live 11](https://www.ableton.com/en/live/) and [Max for Live](https://www.ableton.com/en/live/max-for-live/). Before continuing, make sure that you have installed both of these packages.
