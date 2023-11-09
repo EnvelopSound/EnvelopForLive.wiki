@@ -1,12 +1,18 @@
-[[/media/E4L-banner.png|Envelop for Live]]
+![Logo](doc/E4L-banner.png)
 
-The mission of [Envelop](http://envelop.us) is to unite people through communal immersive listening. 
-We provide a space for listening that allows anyone to feel connection, joy and love. Our immersive audio venues envelop the audience with 32 speakers, amplifying the profound experience of listening together. We host immersive sound experiences that range from live performances and listening parties, to wellness events and educational workshops that feature Envelop for Live our free and open-source immersive audio software tools. Our listening spaces include Envelop SF, Envelop Stream, an online space, and Envelop Satellite, a portable system that can be deployed anywhere. In over five-hundred events and thousands of community members, we have witnessed the simple and joyful act of immersive listening unite neighbors and heal divides.
+The nonprofit mission of [Envelop](http://envelop.us) is to connect and inspire community through immersive listening. Our [listening spaces](https://envelop.us/page/listening-spaces) envelop the audience in pristine 3D sound, amplifying the power of music and nurturing our ability to listen together.
 
-Envelop for Live (E4L) is an open-source audio production framework for spatial audio composition and performance. Envelop for Live operates within the music production environment of Ableton Live 11 and Max for Live. Envelop for Live is designed to be a highly modular, flexible platform for artists to compose and perform spatial audio, and for developers to create new kinds of audio effects for the Ambisonics domain.
+E4L (Envelop for Live) is an open-source spatial audio production toolkit that allows artists to produce and perform unforgettable events in our listening spaces, or explore their own DIY projects. E4L operates within Ableton Live 11 Suite / Max for Live and is designed to be a flexible platform for artists to compose with immersive sound. E4L’s modular design also allows developers to create unique audio effects for the Ambisonics domain.
 
-* [Join the Facebook Group for questions, tips, etc.](https://www.facebook.com/groups/E4LUsers)
-* [Sign up for the Envelop email newsletter](http://www.envelop.us/connect/)
+E4L takes significant time and resources to develop and maintain, but we share it for free, relying on your donations to keep it alive. We believe access to creativity should not be gated solely by large corporations, so we’ve built a collective cornerstone for the future of immersive music.
+
+Help us sustain E4L by contributing to Envelop &mdash; [become an Envelop Member or donor, or contribute any amount to our nonprofit](https://envelop.us/memberships).
+
+* [Visit our website](https://envelop.us/)
+* [Donate to Envelop](https://envelop.us/memberships)
+* [Submit your music for Envelop events](https://envelop.us/page/submit-music)
+* [Create an Envelop Account to join our newsletter](https://envelop.us/auth)
+* [Join the E4L Facebook Group for questions, tips, etc.](https://www.facebook.com/groups/E4LUsers)
 
 ## Getting Started ##
 
