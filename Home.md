@@ -1,4 +1,4 @@
-![Logo](doc/E4L-banner.png)
+[[/media/E4L-banner.png|Envelop for Live]]
 
 The nonprofit mission of [Envelop](http://envelop.us) is to connect and inspire community through immersive listening. Our [listening spaces](https://envelop.us/page/listening-spaces) envelop the audience in pristine 3D sound, amplifying the power of music and nurturing our ability to listen together.
 
