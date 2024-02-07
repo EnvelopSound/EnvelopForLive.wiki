@@ -55,8 +55,8 @@ More detailed manuals are available for each of the devices.
 * [[E4L Meter]]
 
 **3OA VST/AU Plugin Adapters**
-* [[E4L Plugin Instrument]]
-* [[E4L Plugin Effect Send / Return]]
+* [[E4L 3OA Plugin Instrument]]
+* [[E4L 3OA Plugin Effect Send / Return]]
 
 **Legacy Devices (currently unsupported on Apple Silicon)**
 * [[E4L AuraVerb]]
