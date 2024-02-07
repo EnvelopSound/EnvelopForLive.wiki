@@ -54,6 +54,10 @@ More detailed manuals are available for each of the devices.
 * [[E4L HOA Scope]]
 * [[E4L Meter]]
 
+**3OA VST/AU Plugin Adapters**
+* [[E4L Plugin Instrument]]
+* [[E4L Plugin Effect Send / Return]]
+
 **Legacy Devices (currently unsupported on Apple Silicon)**
 * [[E4L AuraVerb]]
 
