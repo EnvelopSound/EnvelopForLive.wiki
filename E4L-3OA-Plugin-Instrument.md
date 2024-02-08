@@ -10,6 +10,5 @@ The circular button at the top of the left-hand routing bar can be used to manua
 
 ### Embedded Version
 
-An alternate approach, developed by Noah Neumark, that embeds a VST plugin instrument inside of a Max 4 Live device is available here:<br />
-https://maxforlive.com/library/device/9949/e4l-vst-loader-midi
+An alternate approach, developed by Noah Neumark, that embeds a VST plugin instrument inside of a Max 4 Live device is available here: https://maxforlive.com/library/device/9949/e4l-vst-loader-midi
 
