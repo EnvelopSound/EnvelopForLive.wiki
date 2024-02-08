@@ -37,7 +37,6 @@ Plugins that unfortunately do *not* work due to VST3 incompatibility:
 
 ### Embedded Version
 
-An alternate approach, developed by Noah Neumark, that embeds a VST plugin effect inside of a Max 4 Live device is available here:<br />
-https://maxforlive.com/library/device/9862/e4l-vst-loader-fx
+An alternate approach, developed by Noah Neumark, that embeds a VST plugin effect inside of a Max 4 Live device is available here: https://maxforlive.com/library/device/9862/e4l-vst-loader-fx
 
 
