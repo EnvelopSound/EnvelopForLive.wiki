@@ -18,7 +18,7 @@ Click the **open** message box next to **in 1** to bring up the UI for the IEM A
 
 The IEM plugin includes a helpful visualizer that helps you identify the channel ordering and location of speakers in your space. Use this UI to define the locations of all your loudspeakers.
 
-***NOTE: Azimuth angles in the IEM plugin are counter-clockwise! This is different from the E4L panners, which use clockwise Azimuth values to match knob rotation. Confirm your speaker placements visually using the IEM UI.***
+*Note: Azimuth angles in the IEM plugin are counter-clockwise! This is different from the E4L panners, which use clockwise Azimuth values to match knob rotation. Confirm your speaker placements visually using the IEM UI.*
 
 [[/media/E4L-Decoder-IEM-UI.png|E4L Decoder IEM UI]]
 
@@ -40,4 +40,4 @@ To load your custom decoder in the [[E4L Master Bus]] device, choose the *Custom
 
 By default no subwoofer output is routed, but there is a basic scaffolding in place for a mono subwoofer output on the right side of the patcher. Simply connect this to an appropriate **out~** outlet if you have a subwoofer in your system.
 
-***NOTE: It is not recommended to spatially decode subwoofer channels within the IEM plugin.***
+*Note: It is not recommended to spatially decode subwoofer channels within the IEM plugin.*
