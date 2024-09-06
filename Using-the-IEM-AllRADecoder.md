@@ -12,7 +12,7 @@ Copy and rename the file `e4l.decoder.example.iem.maxpat` to a useful descriptio
 
 [[/media/E4L-Decoder-IEM.png|E4L Decoder IEM]]
 
-Click the `open` message box next to `in 1` to bring up the UI for the IEM AllRADecoder VST plugin.
+Click the **open** message box next to **in 1** to bring up the UI for the IEM AllRADecoder VST plugin.
 
 ### Place Your Speakers
 
@@ -38,6 +38,6 @@ To load your custom decoder in the [[E4L Master Bus]] device, choose the *Custom
 
 ### Subwoofer Decoding
 
-By default no subwoofer output is routed, but there is a basic scaffolding in place for a mono subwoofer output on the right side of the patcher. Simply connect this to an appropriate `out~` outlet if you have a subwoofer in your system.
+By default no subwoofer output is routed, but there is a basic scaffolding in place for a mono subwoofer output on the right side of the patcher. Simply connect this to an appropriate **out~** outlet if you have a subwoofer in your system.
 
 ***NOTE: It is not recommended to spatially decode subwoofer channels within the IEM plugin.***
