@@ -4,7 +4,7 @@ The [IEM Plug-in Suite](https://plugins.iem.at/) is a collection of high-quality
 
 - Download and install the IEM Suite &mdash; [https://plugins.iem.at/download/](https://plugins.iem.at/download/)
 - Familiarize yourself with custom decoders in E4L &mdash; [[Implementing A Custom Decoder]]
-- Download the IEM decoder template patch &mdash; [e4l.decoder.example.iem.maxpat](https://github.com/EnvelopSound/EnvelopForLive/blob/master/patchers/decoder/e4l.decoder.example.iem.maxpat)
+- Download the IEM decoder template patch &mdash; [`e4l.decoder.example.iem.maxpat`](https://github.com/EnvelopSound/EnvelopForLive/blob/master/patchers/decoder/e4l.decoder.example.iem.maxpat)
 
 ### Open the Patcher
 
