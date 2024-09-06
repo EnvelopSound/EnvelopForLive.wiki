@@ -3,13 +3,13 @@ The [[E4L Master Bus]] supports loading any max patcher with 16 inputs (HOA Ambi
 Reference decoders are located at:  
 https://github.com/EnvelopSound/EnvelopForLive/tree/master/patchers/decoder
 
-For an extremely basic reference on the structure of a decoder patch, consult the **e4l.decoder.example** patch file.
+For an extremely basic reference on the structure of a decoder patch, consult the [`e4l.decoder.example`](https://github.com/EnvelopSound/EnvelopForLive/blob/master/patchers/decoder/e4l.decoder.example.maxpat) patch file.
 
 [[/media/E4L-Decoder.png|E4L Decoder]]
 
 The 16 **in~** objects receive Ambisonics-domain spatial audio in HOA AmbiX format (ACN channel ordering with SN3D weighting). The 16-32 **out~** objects can output whatever type of decoded or transformed audio you like. Typically these are channel feeds for individual loudspeakers.
 
-For an example of a very straightforward single-plane decoder, look at the **e4l.decoder.octo** patch, which decodes 8 channels of audio using the **ambidecode~** object and the **e4l.ambidecode.angles** abstraction to specify the radial positions.
+For an example of a very straightforward single-plane decoder, look at the [`e4l.decoder.octo`](https://github.com/EnvelopSound/EnvelopForLive/blob/master/patchers/decoder/e4l.decoder.octo.maxpat) patch, which decodes 8 channels of audio using the **ambidecode~** object and the **e4l.ambidecode.angles** abstraction to specify the radial positions.
 
 [[/media/E4L-Decoder-Octo.png|E4L Decoder]]
 
@@ -20,6 +20,10 @@ Note that decoder patches should _not_ use the **adc~** or **dac~** objects. The
 To load your custom decoder in the [[E4L Master Bus]] device, choose the *Custom...* option in the Decoder dropdown. A file chooser dialog box will open, allowing you to select your own custom `.maxpat` file with a decoder implementation.
 
 <img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Master-Bus-Custom-Decoder.png" alt="E4L Master Bus Custom Decoder" height="266" />
+
+### Decoder Plugins
+
+3rd-party VST decoders may be embedded within a custom decoder. For a high-quality open-source option, see: [[Using the IEM AllRADecoder]]
 
 ### Remote Decoding
 
