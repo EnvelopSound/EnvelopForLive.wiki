@@ -12,7 +12,7 @@ The left-most metering section displays the levels of the higher-order ambisonic
 
 ### Recording
 
-Beneath the metering is the recording section. The **E4L Master Bus** can record and save multi-channel AIFF files containing the Ambisonics audio. These files can later be played back using the [[E4L B-Format Sampler]] or other Ambisonics software.
+Beneath the metering is the recording section. The **E4L Master Bus** can record and save multi-channel AIFF files containing the Ambisonics audio. Note that this Ambisonics recording is taken prior to the **E4L Master Bus** decoding stage, as such the selected decoder has no impact on the recording. These files can later be played back using the [[E4L B-Format Sampler]] or other software capable of Ambisonics decoding.
 
 To record Ambisonics audio:
 * First, ensure that Live playback is stopped (the controls are disabled while playback is engaged)
