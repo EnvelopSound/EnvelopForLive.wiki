@@ -10,7 +10,7 @@ Create an E4L project with an E4L Master Bus and select the binaural decoder tha
 
 ## Export Track
 
-Create a blank Ableton audio track to capture the stereo recording. Set the **Input Type** of this track to **E4L Master Bus** and the **Input Channel** to **3/4-E4L Master Bus**, which corresponds to the stereo binaural output of the decoder. Arm the track to record.
+Create a blank Ableton audio track to capture the stereo recording. Set the **Input Type** of this track to **E4L Master** and the **Input Channel** to **3/4-E4L Master Bus**, which corresponds to the stereo binaural output of the decoder. Arm the track to record.
 
 <img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Export-Arm.png" alt="E4L Export Track" height="402" />
 
