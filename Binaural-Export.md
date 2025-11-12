@@ -14,6 +14,8 @@ Create a blank Ableton audio track to capture the stereo recording. Set the **In
 
 <img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Export-Arm.png" alt="E4L Export Track" height="402" />
 
+## Record
+
 Hit the main Live **Record** button and this track will now capture the stereo audio from your binaural mix. You can then export or process  this stereo binaural audio file however you like.
 
 <img src="/EnvelopSound/EnvelopForLive/wiki/media/E4L-Export-Record.png" alt="E4L Export Recording" height="404" />
