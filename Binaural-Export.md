@@ -1,6 +1,6 @@
 ## Overview
 
-Exporting a binaural stereo mix from E4L is best done by capturing the output of a binaural decoder in the E4L Master Bus in real-time. This ensures that all track and panning automation is processed.
+Exporting a binaural stereo mix from E4L is best done by capturing the output of a binaural decoder in the E4L Master Bus in real-time. This ensures that all track and panning automation is processed by the E4L devices (when using the Ableton Export Audio/Video feature, the E4L Max for Live devices may not receive all automation events).
 
 ## Master Bus
 
