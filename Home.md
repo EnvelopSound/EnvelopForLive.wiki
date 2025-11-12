@@ -22,6 +22,7 @@ E4L makes use of the advanced routing capabilities in [Live 12](https://www.able
 * [[Getting Started]] - quick guide to basic installation and usage
 * [[Routing Architecture]] - understand the E4L routing architecture
 * [[System Overview]] - a high-level view of the tools and technology
+* [[Binaural Export]] - export a stereo binaural mix
 
 ## Envelop for Live Devices ##
 
