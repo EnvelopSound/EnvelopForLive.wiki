@@ -67,8 +67,4 @@ Click the round button to the right of the Decoder section label to open up a UI
 - _9.1_: L, R, C, LFE, Ls, Rs, HL, HR, HLs, HRs
 - _13.1_: L, R, C, LFE, Ls, Rs, Lss, Rss, HL, HR, HC, HLs, HRs, VOG
 
-**Custom Decoder Development**
-
-Custom decoder development is available as a service, for inquiries contact: info@envelop.us
-
 <img src="/EnvelopSound/EnvelopForLive/wiki/media/2020_Envelop-E4L+ESF-4.1-Binaural-All.png" alt="E4L Master Bus Input" />
