@@ -38,6 +38,7 @@ Note that when using this setting with a Binaural decoder, you may leave all the
 - _Octo_: Clockwise starting from front left
 - _5.1_: SMPTE order - L, R, C, LFE, Ls, Rs
 - _7.1_: SMPTE order - L, R, C, LFE, Ls, Rs, Lss, Rss
+- _7.1.4_: SMPTE order - L, R, C, LFE, Ls, Rs, Lss, Rss, Ltf, Rtf, Ltss, Rtss
 
 **Loading a Custom Decoder**
 
